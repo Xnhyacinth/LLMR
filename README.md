@@ -1,3 +1,5 @@
+> Research code for knowledge-oriented LLM training and evaluation (BBH, CSQA), built on [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory). See `config/` and `evaluation/know/`.
+
 ![# LLaMA Factory](assets/logo.png)
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/hiyouga/LLaMA-Factory?style=social)](https://github.com/hiyouga/LLaMA-Factory/stargazers)
