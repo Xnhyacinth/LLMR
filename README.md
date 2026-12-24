@@ -1,4 +1,4 @@
-> Research code for knowledge-oriented LLM training and evaluation (BBH, CSQA), built on [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory). See `config/` and `evaluation/know/`.
+> Research code for knowledge-oriented LLM training and evaluation (BBH, CSQA), built on [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory). See `config/` and `evaluation/know/`. Benchmark datasets and evaluation JSON dumps are not tracked in this repository; prepare them from the official benchmark sources.
 
 ![# LLaMA Factory](assets/logo.png)
 
